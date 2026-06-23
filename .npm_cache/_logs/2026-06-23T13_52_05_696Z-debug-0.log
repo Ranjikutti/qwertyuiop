@@ -1,0 +1,54 @@
+0 verbose cli /usr/local/bin/node /usr/local/bin/npm
+1 info using npm@10.9.3
+2 info using node@v22.19.0
+3 silly config load:file:/usr/local/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/ranjithj/Documents/protfolio/.npmrc
+5 silly config load:file:/Users/ranjithj/.npmrc
+6 verbose config error loading user config Error: EPERM: operation not permitted, open '/Users/ranjithj/.npmrc'
+6 verbose config     at async open (node:internal/fs/promises:641:25)
+6 verbose config     at async readFile (node:internal/fs/promises:1245:14)
+6 verbose config     at async #loadFile (/usr/local/lib/node_modules/npm/node_modules/@npmcli/config/lib/index.js:589:5)
+6 verbose config     at async Config.load (/usr/local/lib/node_modules/npm/node_modules/@npmcli/config/lib/index.js:250:5)
+6 verbose config     at async #load (/usr/local/lib/node_modules/npm/lib/npm.js:98:5)
+6 verbose config     at async Npm.load (/usr/local/lib/node_modules/npm/lib/npm.js:80:14)
+6 verbose config     at async module.exports (/usr/local/lib/node_modules/npm/lib/cli/entry.js:42:37) {
+6 verbose config   errno: -1,
+6 verbose config   code: 'EPERM',
+6 verbose config   syscall: 'open',
+6 verbose config   path: '/Users/ranjithj/.npmrc'
+6 verbose config }
+7 silly config load:file:/usr/local/etc/npmrc
+8 verbose title npm create vite@latest glacier-portfolio --template react
+9 verbose argv "--cache" "./.npm_cache" "create" "vite@latest" "glacier-portfolio" "--" "--template" "react"
+10 verbose logfile logs-max:10 dir:/Users/ranjithj/Documents/protfolio/.npm_cache/_logs/2026-06-23T13_52_05_696Z-
+11 verbose logfile /Users/ranjithj/Documents/protfolio/.npm_cache/_logs/2026-06-23T13_52_05_696Z-debug-0.log
+12 silly logfile done cleaning log files
+13 http fetch GET https://registry.npmjs.org/npm attempt 1 failed with HPE_INVALID_VERSION
+14 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+15 http fetch GET https://registry.npmjs.org/create-vite attempt 1 failed with HPE_INVALID_VERSION
+16 http fetch GET https://registry.npmjs.org/npm attempt 2 failed with HPE_INVALID_VERSION
+17 http fetch GET https://registry.npmjs.org/create-vite attempt 2 failed with HPE_INVALID_VERSION
+18 http fetch GET https://registry.npmjs.org/create-vite attempt 3 failed with HPE_INVALID_VERSION
+19 http fetch GET https://registry.npmjs.org/npm attempt 3 failed with HPE_INVALID_VERSION
+20 verbose type system
+21 verbose stack FetchError: request to https://registry.npmjs.org/create-vite failed, reason: Parse Error: Invalid HTTP version
+21 verbose stack     at ClientRequest.<anonymous> (/usr/local/lib/node_modules/npm/node_modules/minipass-fetch/lib/index.js:130:14)
+21 verbose stack     at ClientRequest.emit (node:events:519:28)
+21 verbose stack     at emitErrorEvent (node:_http_client:105:11)
+21 verbose stack     at Socket.socketOnData (node:_http_client:567:5)
+21 verbose stack     at Socket.emit (node:events:519:28)
+21 verbose stack     at Readable.read (node:internal/streams/readable:782:10)
+21 verbose stack     at Socket.read (node:net:785:39)
+21 verbose stack     at flow (node:internal/streams/readable:1283:53)
+21 verbose stack     at resume_ (node:internal/streams/readable:1262:3)
+21 verbose stack     at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+22 error code HPE_INVALID_VERSION
+23 error errno HPE_INVALID_VERSION
+24 error request to https://registry.npmjs.org/create-vite failed, reason: Parse Error: Invalid HTTP version
+25 verbose cwd /Users/ranjithj/Documents/protfolio
+26 verbose os Darwin 25.5.0
+27 verbose node v22.19.0
+28 verbose npm  v10.9.3
+29 verbose exit 1
+30 verbose code 1
+31 error A complete log of this run can be found in: /Users/ranjithj/Documents/protfolio/.npm_cache/_logs/2026-06-23T13_52_05_696Z-debug-0.log
